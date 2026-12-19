@@ -1,5 +1,5 @@
 const CACHE_PREFIX = "understudy-audit";
-const CACHE_VERSION = "v12";
+const CACHE_VERSION = "v13";
 const CACHE_NAME = `${CACHE_PREFIX}-${CACHE_VERSION}`;
 const APP_URL = new URL("./audit-app.html", self.location.href).href;
 const APP_SHELL = [
@@ -10,8 +10,8 @@ const APP_SHELL = [
   "./meeting-icons.js",
   "./meetings.css",
   "./manifest.webmanifest",
-  "./icons/understudy-wordmark.svg",
-  "./icons/understudy-mark.svg",
+  "./icons/understudy-wordmark.png",
+  "./icons/understudy-mark.png",
   "./icons/audit-192.png",
   "./icons/audit-512.png",
   "./icons/audit-maskable-512.png",

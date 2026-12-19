@@ -71,7 +71,7 @@
   text-indent: -9999px;
   white-space: nowrap;
   overflow: hidden;
-  background: url("./icons/understudy-wordmark.svg") no-repeat left center / contain;
+  background: url("./icons/understudy-wordmark.png") no-repeat left center / contain;
 }
 .m-summary > header .m-eyebrow::before {
   content: "";
@@ -80,5 +80,5 @@
   height: 22px;
   margin-right: 8px;
   vertical-align: middle;
-  background: url("./icons/understudy-mark.svg") no-repeat center / contain;
+  background: url("./icons/understudy-mark.png") no-repeat center / contain;
 }
