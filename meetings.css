@@ -61,3 +61,24 @@
 .m-blocked ul{padding-left:20px}
 @media(max-width:600px){.m-shell{padding:16px 18px 70px}.m-grid{grid-template-columns:minmax(0,1fr);gap:0}.m-finding{padding:14px}.m-tabs{gap:0}.m-tabs button{flex:1;font-size:.84rem;padding:8px 5px}.m-tabs .btn{flex-basis:100%;margin:8px 0}.m-record{align-items:flex-start;flex-wrap:wrap}.m-section h2{font-size:1.4rem}.m-summary h1{font-size:1.8rem}.m-bar{padding:10px 16px}.m-summary-tools{align-items:flex-start}.m-tooltip{white-space:normal}}
 @media print{body:has(.m-preview){background:white}body:has(.m-preview) .appbar,.m-summary-tools,#meeting-export-status,.m-blocked{display:none!important}.m-preview{max-width:none;padding:0}.m-summary{padding:0}.m-summary section{break-inside:avoid}.m-summary-finding a{color:inherit}}
+
+/* The Owner brief and settings labels identify screens and keep their own text. */
+.appbar:not(.brief-appbar) > div > .brand,
+.appbar > a + .brand {
+  width: clamp(102px, 28vw, 132px);
+  aspect-ratio: 184 / 40;
+  margin-bottom: 3px;
+  text-indent: -9999px;
+  white-space: nowrap;
+  overflow: hidden;
+  background: url("./icons/understudy-wordmark.svg") no-repeat left center / contain;
+}
+.m-summary > header .m-eyebrow::before {
+  content: "";
+  display: inline-block;
+  width: 22px;
+  height: 22px;
+  margin-right: 8px;
+  vertical-align: middle;
+  background: url("./icons/understudy-mark.svg") no-repeat center / contain;
+}
